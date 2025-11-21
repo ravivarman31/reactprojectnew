@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+.bg_background{
+    background: linear-gradient(to right, rgb(85, 0, 255), rgb(255, 0, 251));
+}
+
+.z_index {
+    z-index: 1;
+    position: sticky;
+    top: 0;
+}
